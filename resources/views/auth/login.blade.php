@@ -59,7 +59,43 @@
                     </button>
                 </div>
             </form>
+
+            <!-- Quick Role Selector (Admin, Operator, Customer) -->
+            <div class="mt-6 pt-5 border-t border-cream-200">
+                <p class="text-[11px] font-bold text-espresso-500 uppercase tracking-wider mb-2.5 text-center">{{ __('Pilih Peran Akun') }}</p>
+                <div class="grid grid-cols-3 gap-2">
+                    <button type="button" onclick="selectRole('admin@cargotrace.com', 'password', this)" 
+                            class="role-btn p-2.5 rounded-2xl bg-cream-50 hover:bg-apricot-50 border border-cream-200 hover:border-apricot-300 text-center transition-all cursor-pointer group">
+                        <span class="block text-xs font-extrabold text-apricot-600 group-hover:scale-105 transition-transform">{{ __('Admin') }}</span>
+                        <span class="block text-[10px] text-espresso-500 truncate mt-0.5 font-mono">admin@...</span>
+                    </button>
+                    <button type="button" onclick="selectRole('operator@cargotrace.com', 'password', this)" 
+                            class="role-btn p-2.5 rounded-2xl bg-cream-50 hover:bg-sage-50 border border-cream-200 hover:border-sage-300 text-center transition-all cursor-pointer group">
+                        <span class="block text-xs font-extrabold text-sage-700 group-hover:scale-105 transition-transform">{{ __('Operator') }}</span>
+                        <span class="block text-[10px] text-espresso-500 truncate mt-0.5 font-mono">operator@...</span>
+                    </button>
+                    <button type="button" onclick="selectRole('customer@cargotrace.com', 'password', this)" 
+                            class="role-btn p-2.5 rounded-2xl bg-cream-50 hover:bg-cream-100 border border-cream-200 hover:border-espresso-300 text-center transition-all cursor-pointer group">
+                        <span class="block text-xs font-extrabold text-espresso-800 group-hover:scale-105 transition-transform">{{ __('Customer') }}</span>
+                        <span class="block text-[10px] text-espresso-500 truncate mt-0.5 font-mono">customer@...</span>
+                    </button>
+                </div>
+            </div>
         </div>
     </div>
 </div>
+
+<script>
+function selectRole(email, password, btn) {
+    document.getElementById('email').value = email;
+    document.getElementById('password').value = password;
+    
+    document.querySelectorAll('.role-btn').forEach(b => {
+        b.classList.remove('ring-2', 'ring-sage-500', 'bg-white', 'shadow-sm');
+    });
+    if (btn) {
+        btn.classList.add('ring-2', 'ring-sage-500', 'bg-white', 'shadow-sm');
+    }
+}
+</script>
 @endsection
