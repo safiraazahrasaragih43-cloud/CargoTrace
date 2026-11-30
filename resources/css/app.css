@@ -9,52 +9,52 @@
     --font-sans: 'Plus Jakarta Sans', 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
         'Segoe UI Symbol', 'Noto Color Emoji';
 
-    /* Earthy Cream & Linen Canvas Palette */
-    --color-cream-50: #FAF6F0;
-    --color-cream-100: #F3ECE2;
-    --color-cream-200: #EAE0D2;
-    --color-cream-300: #DED1BE;
+    /* Clean Crystal White & Slate Canvas Palette */
+    --color-cream-50: #F8FAFC;
+    --color-cream-100: #F1F5F9;
+    --color-cream-200: #E2E8F0;
+    --color-cream-300: #CBD5E1;
 
-    /* Sage Olive Accent (Primary Brand) */
-    --color-sage-50: #F2F5F0;
-    --color-sage-100: #E4EBE1;
-    --color-sage-200: #C8D5C2;
-    --color-sage-300: #B2C2AB;
-    --color-sage-400: #9BAB94;
-    --color-sage-500: #879880;
-    --color-sage-600: #6B7D64;
-    --color-sage-700: #4F5E4A;
+    /* Deep Maritime Navy Blue (Primary Brand & Hero Cards) */
+    --color-sage-50: #F0F7FF;
+    --color-sage-100: #E0EFFE;
+    --color-sage-200: #BAE6FD;
+    --color-sage-300: #7DD3FC;
+    --color-sage-400: #38BDF8;
+    --color-sage-500: #0D2847;
+    --color-sage-600: #0A1F36;
+    --color-sage-700: #071626;
 
-    /* Warm Apricot / Terracotta Orange (CTAs & Highlights) */
-    --color-apricot-50: #FFF5EB;
-    --color-apricot-100: #FEEAD6;
-    --color-apricot-200: #FCD5AE;
-    --color-apricot-400: #F7B16C;
-    --color-apricot-500: #F2994A;
-    --color-apricot-600: #DE7E2B;
+    /* Rich Burnt Terracotta Orange (CTAs, Buttons & Highlights) */
+    --color-apricot-50: #FFF7ED;
+    --color-apricot-100: #FFEDD5;
+    --color-apricot-200: #FED7AA;
+    --color-apricot-400: #FB923C;
+    --color-apricot-500: #C8501E;
+    --color-apricot-600: #A83E12;
 
-    /* Warm Espresso Charcoal (Typography) */
-    --color-espresso-900: #2C2724;
-    --color-espresso-800: #403A35;
-    --color-espresso-600: #665E57;
-    --color-espresso-500: #877E75;
-    --color-espresso-400: #AAA096;
+    /* Deep Slate Navy Typography */
+    --color-espresso-900: #0F172A;
+    --color-espresso-800: #1E293B;
+    --color-espresso-600: #334155;
+    --color-espresso-500: #64748B;
+    --color-espresso-400: #94A3B8;
 }
 
 @layer components {
     .glass-card {
-        @apply bg-white/65 backdrop-blur-xl border border-white/85 shadow-[0_12px_36px_-12px_rgba(44,39,36,0.08)];
+        @apply bg-white/75 backdrop-blur-xl border border-slate-200/80 shadow-[0_12px_36px_-12px_rgba(15,23,42,0.06)];
     }
 
     .glass-card-strong {
-        @apply bg-white/80 backdrop-blur-2xl border border-white/95 shadow-[0_18px_44px_-14px_rgba(44,39,36,0.10)];
+        @apply bg-white/90 backdrop-blur-2xl border border-white shadow-[0_18px_44px_-14px_rgba(15,23,42,0.08)];
     }
 
     .glass-sage {
-        @apply bg-sage-500/90 backdrop-blur-xl border border-white/30 shadow-[0_20px_50px_-15px_rgba(135,152,128,0.45)];
+        @apply bg-[#0D2847] text-white backdrop-blur-xl border border-white/20 shadow-[0_20px_50px_-15px_rgba(13,40,71,0.45)];
     }
 
     .glass-sidebar {
-        @apply bg-white/75 backdrop-blur-2xl border-r border-white/85 shadow-[8px_0_32px_-12px_rgba(44,39,36,0.06)];
+        @apply bg-white/80 backdrop-blur-2xl border-r border-slate-200/80 shadow-[8px_0_32px_-12px_rgba(15,23,42,0.04)];
     }
 }

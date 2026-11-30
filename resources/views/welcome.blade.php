@@ -17,9 +17,9 @@
 
     <!-- Ambient Soft Glassmorphism Background Orbs -->
     <div class="fixed inset-0 pointer-events-none overflow-hidden z-0">
-        <div class="absolute -top-32 -right-32 w-[560px] h-[560px] rounded-full bg-sage-200/50 blur-[110px]"></div>
-        <div class="absolute top-1/3 -left-32 w-[480px] h-[480px] rounded-full bg-apricot-200/45 blur-[110px]"></div>
-        <div class="absolute -bottom-32 right-1/4 w-[460px] h-[460px] rounded-full bg-sage-100/70 blur-[110px]"></div>
+        <div class="absolute -top-32 -right-32 w-[560px] h-[560px] rounded-full bg-blue-200/40 blur-[110px]"></div>
+        <div class="absolute top-1/3 -left-32 w-[480px] h-[480px] rounded-full bg-sky-100/50 blur-[110px]"></div>
+        <div class="absolute -bottom-32 right-1/4 w-[460px] h-[460px] rounded-full bg-blue-100/40 blur-[110px]"></div>
     </div>
 
     <!-- Top Sticky Glass Navigation Bar -->
@@ -78,7 +78,7 @@
 
                     <div class="space-y-3.5">
                         <h1 class="text-4xl sm:text-5xl lg:text-[3.35rem] font-extrabold tracking-tight text-espresso-900 leading-[1.1]">
-                            {!! __('Visibilitas cerdas untuk <span class="text-sage-600">kargo global</span> Anda') !!}
+                            {{ __('Visibilitas cerdas untuk kargo global Anda') }}
                         </h1>
                         <p class="text-base sm:text-lg text-espresso-600 max-w-xl leading-relaxed">
                             {{ __('Pantau rute Asia Tenggara–Eropa, Asia–Amerika Utara, hingga Australia secara real-time dengan aturan ETA deterministik, peta interaktif, dan manajemen kendala terpusat.') }}
@@ -95,7 +95,7 @@
                                    placeholder="{{ __('Masukkan nomor resi (cth: CT-20261101-9821)') }}"
                                    class="w-full pl-11 pr-4 py-3 bg-white/70 border border-cream-200/80 rounded-2xl text-sm font-mono text-espresso-900 placeholder-espresso-400 focus:outline-none focus:bg-white focus:ring-2 focus:ring-sage-500 transition-all">
                         </div>
-                        <button type="submit" class="px-6 py-3 rounded-2xl bg-sage-500 hover:bg-sage-600 text-white font-bold text-sm shadow-lg shadow-sage-500/25 transition-all flex items-center justify-center gap-2 cursor-pointer shrink-0">
+                        <button type="submit" class="px-6 py-3 rounded-2xl bg-apricot-500 hover:bg-apricot-600 text-white font-bold text-sm shadow-lg shadow-apricot-500/25 transition-all flex items-center justify-center gap-2 cursor-pointer shrink-0">
                             <span>{{ __('Lacak Kargo') }}</span>
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
                         </button>
