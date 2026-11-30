@@ -486,7 +486,7 @@
             </div>
 
             <!-- REST API ENDPOINT REFERENCE -->
-            <div class="p-6 rounded-3xl bg-sage-500 text-white shadow-[0_14px_35px_-15px_rgba(135,152,128,0.45)] space-y-3 text-xs">
+            <div class="p-6 rounded-3xl bg-sage-500 text-white shadow-[0_14px_35px_-15px_rgba(13,40,71,0.35)] space-y-3 text-xs">
                 <div class="flex items-center gap-2 font-extrabold">
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
                     <span>{{ __('Akses REST API Developer') }}</span>

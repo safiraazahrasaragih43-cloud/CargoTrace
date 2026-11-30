@@ -6,7 +6,7 @@
 @section('content')
 <div class="space-y-6 max-w-5xl mx-auto">
     <!-- Hero Search Card -->
-    <div class="relative overflow-hidden rounded-3xl bg-sage-500 text-white p-7 sm:p-10 shadow-[0_18px_45px_-15px_rgba(135,152,128,0.45)]">
+    <div class="relative overflow-hidden rounded-3xl bg-sage-500 text-white p-7 sm:p-10 shadow-[0_18px_45px_-15px_rgba(13,40,71,0.35)]">
         <div class="absolute -right-12 -bottom-12 w-56 h-56 rounded-full bg-white/10 pointer-events-none"></div>
 
         <div class="relative z-10 max-w-2xl space-y-5">

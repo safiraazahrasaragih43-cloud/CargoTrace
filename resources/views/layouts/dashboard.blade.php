@@ -30,8 +30,8 @@
 
     <!-- Ambient Soft Glassmorphism Background Orbs -->
     <div class="fixed inset-0 pointer-events-none overflow-hidden z-0">
-        <div class="absolute -top-24 right-10 w-[440px] h-[440px] rounded-full bg-sage-200/45 blur-[100px]"></div>
-        <div class="absolute bottom-0 left-1/4 w-[400px] h-[400px] rounded-full bg-apricot-200/35 blur-[100px]"></div>
+        <div class="absolute -top-24 right-10 w-[440px] h-[440px] rounded-full bg-blue-200/40 blur-[100px]"></div>
+        <div class="absolute bottom-0 left-1/4 w-[400px] h-[400px] rounded-full bg-sky-100/50 blur-[100px]"></div>
     </div>
 
     @if($isStaffConsole)
@@ -203,8 +203,8 @@
                         <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
                         <span>{{ __('Halaman Depan') }}</span>
                     </a>
-                    <div class="flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sage-100/90 text-sage-700 text-xs font-bold">
-                        <span class="w-2 h-2 rounded-full bg-sage-600 animate-pulse"></span>
+                    <div class="flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sky-100/90 text-sky-950 text-xs font-bold border border-sky-200/60">
+                        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
                         <span>{{ __('Sistem Normal') }}</span>
                     </div>
                 </div>

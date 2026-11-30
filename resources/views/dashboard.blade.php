@@ -10,7 +10,7 @@
 
 <div class="space-y-7">
     <!-- Welcome Header Banner -->
-    <div class="relative overflow-hidden rounded-3xl bg-sage-500 text-white p-6 sm:p-8 shadow-[0_18px_45px_-15px_rgba(135,152,128,0.45)]">
+    <div class="relative overflow-hidden rounded-3xl bg-sage-500 text-white p-6 sm:p-8 shadow-[0_18px_45px_-15px_rgba(13,40,71,0.35)]">
         <div class="absolute -right-12 -top-12 w-56 h-56 rounded-full bg-white/10 pointer-events-none"></div>
         <div class="absolute right-24 -bottom-16 w-40 h-40 rounded-full bg-white/10 pointer-events-none"></div>
 
@@ -101,10 +101,10 @@
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             <div class="p-4 rounded-2xl glass-sage flex items-center justify-between">
                 <div>
-                    <p class="text-[10px] font-bold uppercase tracking-wider text-sage-700">{{ __('Ketepatan Tiba (On-Time Rate)') }}</p>
-                    <p class="text-xl font-extrabold text-espresso-900 mt-0.5">{{ $kpis['on_time_delivery_rate'] ?? 100 }}%</p>
+                    <p class="text-[10px] font-bold uppercase tracking-wider text-sky-200">{{ __('Ketepatan Tiba (On-Time Rate)') }}</p>
+                    <p class="text-xl font-extrabold text-white mt-0.5">{{ $kpis['on_time_delivery_rate'] ?? 100 }}%</p>
                 </div>
-                <span class="px-2.5 py-1 rounded-full bg-white/80 text-[10px] font-bold text-sage-700">{{ __('Rute Eropa') }}</span>
+                <span class="px-2.5 py-1 rounded-full bg-white/20 text-[10px] font-bold text-white border border-white/20">{{ __('Rute Eropa') }}</span>
             </div>
 
             <div class="p-4 rounded-2xl glass-card border-apricot-200/80 flex items-center justify-between">
@@ -234,7 +234,7 @@
             </div>
             <div class="flex items-center gap-2.5">
                 <span class="px-3.5 py-1.5 rounded-full bg-cream-100 text-xs font-bold text-espresso-700">Total: <strong class="text-espresso-900">{{ $shipments->total() }}</strong></span>
-                <a href="{{ route('shipments.index') }}" class="px-4 py-1.5 rounded-full bg-sage-500 hover:bg-sage-600 text-white text-xs font-bold transition-colors">
+                <a href="{{ route('shipments.index') }}" class="px-4 py-1.5 rounded-full bg-apricot-500 hover:bg-apricot-600 text-white text-xs font-bold shadow-sm transition-colors">
                     {{ __('Buka Semua Daftar') }} &rarr;
                 </a>
             </div>
@@ -449,7 +449,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (typeof window.Chart === 'undefined') return;
 
         Chart.defaults.font.family = "'Plus Jakarta Sans', 'Inter', sans-serif";
-        Chart.defaults.color = '#635952';
+        Chart.defaults.color = '#64748B';
 
         // 1. Shipments by Status (Doughnut)
         const statusEntries = Object.entries(chartPayload.status || {});
@@ -466,9 +466,9 @@ document.addEventListener('DOMContentLoaded', () => {
                         labels: statusEntries.map(([k]) => k.replace(/_/g, ' ')),
                         datasets: [{
                             data: statusEntries.map(([, v]) => v),
-                            backgroundColor: ['#879880', '#F2994A', '#6D7F66', '#E4C39A', '#E11D48', '#A3B19D', '#2C2724'],
+                            backgroundColor: ['#0D2847', '#C8501E', '#0284C7', '#F59E0B', '#E11D48', '#64748B', '#1E293B'],
                             borderWidth: 2,
-                            borderColor: 'rgba(255,255,255,0.85)',
+                            borderColor: 'rgba(255,255,255,0.95)',
                         }]
                     },
                     options: {
@@ -499,7 +499,8 @@ document.addEventListener('DOMContentLoaded', () => {
                         datasets: [{
                             label: @json(__('Jumlah Pengiriman')),
                             data: carrierEntries.map(([, v]) => v),
-                            backgroundColor: 'rgba(135, 152, 128, 0.85)',
+                            backgroundColor: 'rgba(13, 40, 71, 0.85)',
+                            hoverBackgroundColor: 'rgba(200, 80, 30, 0.9)',
                             borderRadius: 10,
                             maxBarThickness: 32,
                         }]
@@ -509,7 +510,7 @@ document.addEventListener('DOMContentLoaded', () => {
                         maintainAspectRatio: false,
                         plugins: { legend: { display: false } },
                         scales: {
-                            y: { beginAtZero: true, ticks: { precision: 0, font: { size: 10 } }, grid: { color: 'rgba(227,219,205,0.45)' } },
+                            y: { beginAtZero: true, ticks: { precision: 0, font: { size: 10 } }, grid: { color: 'rgba(226, 232, 240, 0.8)' } },
                             x: { ticks: { font: { size: 10, weight: '600' } }, grid: { display: false } }
                         }
                     }
@@ -533,7 +534,8 @@ document.addEventListener('DOMContentLoaded', () => {
                         datasets: [{
                             label: @json(__('Total Kasus')),
                             data: excEntries.map(([, v]) => v),
-                            backgroundColor: 'rgba(242, 153, 74, 0.85)',
+                            backgroundColor: 'rgba(200, 80, 30, 0.85)',
+                            hoverBackgroundColor: 'rgba(168, 62, 18, 0.95)',
                             borderRadius: 10,
                             maxBarThickness: 26,
                         }]
@@ -544,7 +546,7 @@ document.addEventListener('DOMContentLoaded', () => {
                         maintainAspectRatio: false,
                         plugins: { legend: { display: false } },
                         scales: {
-                            x: { beginAtZero: true, ticks: { precision: 0, font: { size: 10 } }, grid: { color: 'rgba(227,219,205,0.45)' } },
+                            x: { beginAtZero: true, ticks: { precision: 0, font: { size: 10 } }, grid: { color: 'rgba(226, 232, 240, 0.8)' } },
                             y: { ticks: { font: { size: 10, weight: '600' } }, grid: { display: false } }
                         }
                     }

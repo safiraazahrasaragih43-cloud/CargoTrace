@@ -438,13 +438,13 @@ function initWorldLocationsMap() {
             allPinsBounds.push(pt);
 
             const isAirport = hub.type === 'AIRPORT';
-            const pinColor = isAirport ? '#8B5CF6' : (hub.type === 'CUSTOMS' ? '#E11D48' : '#879880');
+            const pinColor = isAirport ? '#8B5CF6' : (hub.type === 'CUSTOMS' ? '#E11D48' : '#0D2847');
             const pinBorder = '#FFFFFF';
             const iconSymbol = isAirport ? '✈' : '⚓';
 
             const icon = window.L.divIcon({
                 className: 'custom-hub-pin',
-                html: `<div style="background:${pinColor};border:2.5px solid ${pinBorder};width:24px;height:24px;border-radius:9999px;box-shadow:0 3px 10px rgba(44,39,36,0.3);display:flex;align-items:center;justify-content:center;color:#fff;font-size:11px;font-weight:800;">${iconSymbol}</div>`,
+                html: `<div style="background:${pinColor};border:2.5px solid ${pinBorder};width:24px;height:24px;border-radius:9999px;box-shadow:0 3px 10px rgba(13,40,71,0.3);display:flex;align-items:center;justify-content:center;color:#fff;font-size:11px;font-weight:800;">${iconSymbol}</div>`,
                 iconSize: [24, 24],
                 iconAnchor: [12, 12],
                 popupAnchor: [0, -14],
@@ -453,9 +453,9 @@ function initWorldLocationsMap() {
             const connected = hubConnectedRoutes[hub.code] || [];
             let connectedHtml = '';
             if (connected.length > 0) {
-                connectedHtml = `<div style="margin-top:6px;padding-top:6px;border-top:1px solid #EAE6DF;font-size:11px;">
-                    <strong style="color:#6B7D64;">{{ __('Rute Maritim Terhubung') }}:</strong>
-                    <ul style="margin:2px 0 0 14px;padding:0;color:#2C2724;">
+                connectedHtml = `<div style="margin-top:6px;padding-top:6px;border-top:1px solid #E2E8F0;font-size:11px;">
+                    <strong style="color:#0D2847;">{{ __('Rute Maritim Terhubung') }}:</strong>
+                    <ul style="margin:2px 0 0 14px;padding:0;color:#1E293B;">
                         ${connected.map(r => `<li>${r}</li>`).join('')}
                     </ul>
                 </div>`;
@@ -466,14 +466,14 @@ function initWorldLocationsMap() {
                 .bindPopup(`
                     <div style="font-family:sans-serif;font-size:12px;line-height:1.45;min-width:200px;">
                         <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:3px;">
-                            <strong style="font-size:13px;color:#2C2724;">${esc(hub.name)}</strong>
-                            <span style="background:#E2E8DF;color:#4F5E4A;padding:1px 6px;border-radius:9999px;font-family:monospace;font-weight:bold;font-size:10px;">${esc(hub.code)}</span>
+                            <strong style="font-size:13px;color:#0F172A;">${esc(hub.name)}</strong>
+                            <span style="background:#E0EFFE;color:#0D2847;padding:1px 6px;border-radius:9999px;font-family:monospace;font-weight:bold;font-size:10px;">${esc(hub.code)}</span>
                         </div>
-                        <div style="color:#665E57;font-size:11px;">
+                        <div style="color:#64748B;font-size:11px;">
                             <span>${esc(hub.city)}, ${esc(hub.country)}</span> &bull; 
-                            <span style="font-weight:600;color:#E07A2B;">${esc(hub.type)}</span>
+                            <span style="font-weight:600;color:#C8501E;">${esc(hub.type)}</span>
                         </div>
-                        <div style="font-family:monospace;font-size:10px;color:#879880;margin-top:2px;">
+                        <div style="font-family:monospace;font-size:10px;color:#64748B;margin-top:2px;">
                             GPS: ${esc(hub.lat.toFixed(4))}, ${esc(hub.lng.toFixed(4))}
                         </div>
                         ${connectedHtml}
@@ -719,11 +719,11 @@ function initWorldLocationsMap() {
                     <div style="color:#665E57;font-size:11px;font-weight:600;margin-bottom:6px;">
                         ${esc(seg.from)} &rarr; ${esc(seg.to)}
                     </div>
-                    <div style="background:#F6F4EF;padding:6px 8px;border-radius:8px;font-size:11px;space-y:2px;">
-                        <div><strong style="color:#2C2724;">{{ __('Total Jarak:') }}</strong> <span style="font-family:monospace;font-weight:bold;color:${corridor.color};">${seg.km.toLocaleString()} km</span> <span style="color:#879880;">(${seg.nm.toLocaleString()} NM)</span></div>
-                        <div><strong style="color:#2C2724;">{{ __('Estimasi Waktu Tempuh:') }}</strong> ${esc(seg.transit)}</div>
-                        <div><strong style="color:#2C2724;">${esc(corridor.sla)}</strong></div>
-                        <div style="font-size:10px;color:#879880;margin-top:2px;">${esc(corridor.exception)}</div>
+                    <div style="background:#F1F5F9;padding:6px 8px;border-radius:8px;font-size:11px;space-y:2px;">
+                        <div><strong style="color:#0F172A;">{{ __('Total Jarak:') }}</strong> <span style="font-family:monospace;font-weight:bold;color:${corridor.color};">${seg.km.toLocaleString()} km</span> <span style="color:#64748B;">(${seg.nm.toLocaleString()} NM)</span></div>
+                        <div><strong style="color:#0F172A;">{{ __('Estimasi Waktu Tempuh:') }}</strong> ${esc(seg.transit)}</div>
+                        <div><strong style="color:#0F172A;">${esc(corridor.sla)}</strong></div>
+                        <div style="font-size:10px;color:#64748B;margin-top:2px;">${esc(corridor.exception)}</div>
                     </div>
                 </div>
             `;
@@ -735,10 +735,10 @@ function initWorldLocationsMap() {
                 const badgeIcon = window.L.divIcon({
                     className: 'route-distance-badge',
                     html: `
-                        <div class="route-distance-pill" style="border-color:${corridor.color};color:#2C2724;" title="${esc(seg.from)} &rarr; ${esc(seg.to)}">
+                        <div class="route-distance-pill" style="border-color:${corridor.color};color:#0F172A;" title="${esc(seg.from)} &rarr; ${esc(seg.to)}">
                             <span style="display:inline-block;width:6px;height:6px;border-radius:9999px;background:${corridor.color};"></span>
                             <span>${seg.km.toLocaleString()} km</span>
-                            <span style="color:#879880;font-size:9px;">(${seg.nm.toLocaleString()} NM)</span>
+                            <span style="color:#64748B;font-size:9px;">(${seg.nm.toLocaleString()} NM)</span>
                         </div>
                     `,
                     iconSize: [110, 24],
